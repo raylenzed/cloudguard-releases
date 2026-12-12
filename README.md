@@ -2,7 +2,7 @@
 
 > **专为独立开发者、AI 重度玩家与多云运维打造的 macOS 原生「多云资产、域名到期、多 Key AI 额度与本机 CLI 切号」只读哨台。**
 
-[![Latest Release](https://img.shields.io/badge/macOS_14+-v7.7.0_Pure_AppKit-2563EB?style=flat-square)](https://github.com/raylenzed/cloudguard-releases/releases)
+[![Latest Release](https://img.shields.io/badge/macOS_14+-v7.7.1_Pure_AppKit-2563EB?style=flat-square)](https://github.com/raylenzed/cloudguard-releases/releases)
 [![Built-in Providers](https://img.shields.io/badge/内置厂商与插件-44+_&_开放_.cgplugin-059669?style=flat-square)](./PLUGINS.md)
 [![Zero Telemetry](https://img.shields.io/badge/隐私架构-零自有后端_·_默认只读-0F172A?style=flat-square)](https://cloudguard.openrowan.com/privacy.html)
 
