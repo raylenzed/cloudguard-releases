@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="CloudGuard 跨云资产与免装 CLI 双模总览">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEF2F9"/>
+      <stop offset="100%" stop-color="#E2E8F4"/>
+    </linearGradient>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="110%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="960" height="560" rx="22" fill="url(#bg)"/>
+  <!-- macOS AppKit Window -->
+  <g filter="url(#shadow)">
+    <rect x="28" y="24" width="904" height="512" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <!-- Sidebar -->
+    <path d="M44 24 H222 V536 H44 Q28 536 28 520 V40 Q28 24 44 24 Z" fill="#FFFFFF"/>
+    <line x1="222" y1="24" x2="222" y2="536" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Traffic lights -->
+    <circle cx="50" cy="44" r="5.8" fill="#FF5F57"/>
+    <circle cx="69" cy="44" r="5.8" fill="#FEBC2E"/>
+    <circle cx="88" cy="44" r="5.8" fill="#28C840"/>
+    <!-- Search box -->
+    <rect x="42" y="64" width="166" height="28" rx="7" fill="#F1F5F9" stroke="#E2E8F0"/>
+    <text x="54" y="82" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" fill="#64748B">⌘K 快搜 / 秒切账号</text>
+
+    <!-- Sidebar Nav -->
+    <text x="46" y="112" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10" font-weight="700" fill="#94A3B8">工作台</text>
+    <text x="52" y="133" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#334155">⇄  按软件切号</text>
+    <text x="176" y="133" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" font-weight="700" fill="#059669">干净</text>
+
+    <rect x="40" y="144" width="170" height="28" rx="7" fill="#EFF6FF"/>
+    <text x="52" y="162" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="700" fill="#1D4ED8">⊞  跨云总览</text>
+    <text x="168" y="162" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="700" fill="#1D4ED8">14 VM</text>
+
+    <text x="52" y="190" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#334155">🌐  查域名 / 到期</text>
+    <text x="170" y="190" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="700" fill="#7C3AED">25 域</text>
+
+    <text x="52" y="216" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#334155">🧩  插件与厂商</text>
+    <text x="182" y="216" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="700" fill="#64748B">44</text>
+
+    <text x="46" y="248" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10" font-weight="700" fill="#94A3B8">公有云与海外 VPS (双模直连)</text>
+    <text x="52" y="270" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">☁️  GCP</text>
+    <text x="174" y="270" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#059669">3 VM</text>
+    <text x="52" y="295" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">🟠  AWS (SigV4 双模)</text>
+    <text x="174" y="295" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#D97706">3 VM</text>
+    <text x="52" y="320" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">🟧  阿里云 (直连双模)</text>
+    <text x="174" y="320" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#059669">2 VM</text>
+    <text x="52" y="345" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">🔵  腾讯云 (免 coscli)</text>
+    <text x="174" y="345" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#0284C7">2 VM</text>
+    <text x="52" y="370" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">🔴  Oracle Always Free</text>
+    <text x="174" y="370" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#DC2626">2 VM</text>
+    <text x="52" y="395" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">⚡  搬瓦工 / Hetzner</text>
+    <text x="174" y="395" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#059669">2 VM</text>
+
+    <text x="46" y="428" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10" font-weight="700" fill="#94A3B8">域名边缘与多 Key AI</text>
+    <text x="52" y="450" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">🔥  Cloudflare (REST v4)</text>
+    <text x="52" y="474" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">🤖  OpenAI / Gemini / DS</text>
+
+    <!-- Bottom Privacy Pill -->
+    <rect x="42" y="498" width="166" height="26" rx="7" fill="#EEF2FF" stroke="#C7D2FE"/>
+    <text x="54" y="515" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" font-weight="700" fill="#3730A3">👁 ⇧⌘H 隐私打码已开启</text>
+
+    <!-- Main Content Area -->
+    <text x="248" y="58" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="18" font-weight="800" fill="#0F172A">跨云资产哨台总览</text>
+    <rect x="404" y="42" width="70" height="22" rx="11" fill="#DCFCE7"/>
+    <text x="415" y="57" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" font-weight="700" fill="#15803D">默认只读</text>
+    <rect x="482" y="42" width="142" height="22" rx="11" fill="#EFF6FF"/>
+    <text x="493" y="57" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" font-weight="700" fill="#1D4ED8">五大云免装 CLI 双模</text>
+    <text x="248" y="78" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#64748B">100% Pure AppKit 原生渲染 · 零自有后台 · 所有请求从本机直连各大云官方 HTTPS API</text>
+
+    <rect x="810" y="42" width="98" height="30" rx="8" fill="#2563EB"/>
+    <text x="831" y="61" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">↻ 全云刷新</text>
+
+    <!-- 4 Metric Cards -->
+    <rect x="248" y="96" width="152" height="76" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="262" y="118" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" font-weight="600" fill="#64748B">运行中云主机 / 小鸡</text>
+    <text x="262" y="148" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#0F172A">14 / 15</text>
+    <text x="348" y="148" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" font-weight="700" fill="#059669">跨 7 云</text>
+
+    <rect x="412" y="96" width="152" height="76" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="426" y="118" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" font-weight="600" fill="#64748B">现金余额 &amp; AI 总额度</text>
+    <text x="426" y="148" font-family="-apple-system, sans-serif" font-size="23" font-weight="800" fill="#0F172A">$542.80</text>
+
+    <rect x="576" y="96" width="152" height="76" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="590" y="118" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" font-weight="600" fill="#64748B">托管域名 &amp; SSL 证书</text>
+    <text x="590" y="148" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#1D4ED8">25</text>
+    <text x="626" y="148" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" font-weight="700" fill="#059669">TLS 1.3 正常</text>
+
+    <rect x="740" y="96" width="168" height="76" rx="12" fill="#FFF7ED" stroke="#FDBA74"/>
+    <text x="754" y="118" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" font-weight="700" fill="#9A3412">30 天内到期 / 回收预警</text>
+    <text x="754" y="148" font-family="-apple-system, sans-serif" font-size="24" font-weight="800" fill="#C2410C">2 项</text>
+    <text x="808" y="148" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" font-weight="700" fill="#9A3412">飞书已推送</text>
+
+    <!-- VM & Quota Table Card -->
+    <rect x="248" y="188" width="660" height="232" rx="13" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="266" y="214" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="800" fill="#0F172A">主力实例状态 · 月流量包进度与预付费到期日历 (脱敏展示)</text>
+    <line x1="248" y1="228" x2="908" y2="228" stroke="#F1F5F9"/>
+
+    <!-- Row 1 -->
+    <text x="266" y="254" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="700" fill="#0F172A">AWS Lightsail · jp-edge-01</text>
+    <text x="450" y="254" font-family="ui-monospace, monospace" font-size="11" fill="#475569">198.51.••.•• · ap-northeast-1</text>
+    <rect x="650" y="244" width="110" height="8" rx="4" fill="#E2E8F0"/>
+    <rect x="650" y="244" width="28" height="8" rx="4" fill="#2563EB"/>
+    <text x="772" y="254" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" font-weight="700" fill="#059669">流量 412 / 3072G</text>
+
+    <!-- Row 2 -->
+    <line x1="266" y1="270" x2="890" y2="270" stroke="#F1F5F9"/>
+    <text x="266" y="296" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="700" fill="#0F172A">腾讯云轻量 · hk-proxy-2c4g</text>
+    <text x="450" y="296" font-family="ui-monospace, monospace" font-size="11" fill="#475569">203.0.••.•• · ap-hongkong</text>
+    <rect x="650" y="286" width="110" height="8" rx="4" fill="#E2E8F0"/>
+    <rect x="650" y="286" width="38" height="8" rx="4" fill="#0284C7"/>
+    <text x="772" y="296" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" font-weight="700" fill="#0F172A">剩 95 天 · 340/1000G</text>
+
+    <!-- Row 3 -->
+    <line x1="266" y1="312" x2="890" y2="312" stroke="#F1F5F9"/>
+    <text x="266" y="338" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="700" fill="#0F172A">Oracle Cloud · arm-4c24g-free</text>
+    <text x="450" y="338" font-family="ui-monospace, monospace" font-size="11" fill="#475569">192.0.••.•• · ap-tokyo-1</text>
+    <rect x="650" y="328" width="110" height="8" rx="4" fill="#E2E8F0"/>
+    <rect x="650" y="328" width="52" height="8" rx="4" fill="#059669"/>
+    <text x="772" y="338" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" font-weight="700" fill="#059669">永久免费 · CPU 28%</text>
+
+    <!-- Row 4 -->
+    <line x1="266" y1="354" x2="890" y2="354" stroke="#F1F5F9"/>
+    <text x="266" y="380" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="700" fill="#0F172A">搬瓦工 CN2GIA · lax-dc6</text>
+    <text x="450" y="380" font-family="ui-monospace, monospace" font-size="11" fill="#475569">198.51.••.•• · USCA_6</text>
+    <rect x="650" y="370" width="110" height="8" rx="4" fill="#E2E8F0"/>
+    <rect x="650" y="370" width="94" height="8" rx="4" fill="#EA580C"/>
+    <text x="772" y="380" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" font-weight="700" fill="#C2410C">860/1000G (12-28重置)</text>
+
+    <!-- Bottom Dual-Mode & Plugin Banner -->
+    <rect x="248" y="434" width="660" height="84" rx="13" fill="#0F172A"/>
+    <text x="268" y="464" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="800" fill="#F8FAFC">✨ 免装臃肿 CLI 双模引擎 + .cgplugin 开放插件架构</text>
+    <text x="268" y="486" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#CBD5E1">本机已装 gcloud / aws / aliyun / tccli / cf 则自动免密复用；未装 CLI 亦可直接填入只读 AK/SK 纯 Go 原生直连。</text>
+    <text x="268" y="504" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" fill="#93C5FD">密钥存储于本机 0600 权限文件并受 Touch ID 保护 · 支持一键同步 ~/.ssh/config 与受控修改跨商 DNS</text>
+  </g>
+</svg>
