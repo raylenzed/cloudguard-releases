@@ -1,0 +1,28 @@
+name: "✨ 新功能 / 新厂商许愿 (Feature Request)"
+description: "希望 CloudGuard 支持新的云厂商、AI 平台或增加实用功能"
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: 需求类型
+      options:
+        - 新增内置云厂商 / VPS / 域名商
+        - 新增 AI 额度 / Coding 工具支持
+        - 界面交互与效率体验优化
+        - 告警 / 备份 / 跨端（iOS / Linux Server）能力
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 你希望增加什么功能或接入哪家厂商？
+      placeholder: "例如：希望内置某某云的轻量服务器到期时间与账单余额查询，官方 API 文档链接为 https://..."
+    validations:
+      required: true
+  - type: textarea
+    id: usecase
+    attributes:
+      label: 你的使用场景
+      placeholder: "描述一下平时怎么用它，方便我们设计最顺手的交互"

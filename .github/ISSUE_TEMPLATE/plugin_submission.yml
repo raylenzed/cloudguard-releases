@@ -1,0 +1,26 @@
+name: "🧩 提交第三方插件 (Community Plugin)"
+description: "分享你开发的 .cgplugin 第三方插件，供社区用户一键导入使用"
+title: "[Plugin] "
+labels: ["plugin"]
+body:
+  - type: input
+    id: plugin_id
+    attributes:
+      label: 插件名称与 ID
+      placeholder: "例如：Proxmox VE 集群监控 (proxmox_lab)"
+    validations:
+      required: true
+  - type: input
+    id: repo_url
+    attributes:
+      label: 插件开源仓库与 Release .cgplugin 下载地址
+      placeholder: "https://github.com/yourname/cloudguard-plugin-xxx"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 支持的资产能力与所需最小只读权限说明
+      placeholder: "说明该插件扫描哪些指标、访问哪些官方 API 域名、需要什么只读权限"
+    validations:
+      required: true

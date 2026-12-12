@@ -1,0 +1,19 @@
+name: "🐛 Bug 反馈 (Bug Report)"
+description: "反馈扫描报错、UI 显示异常或崩溃问题（截图前可按 ⇧⌘H 开启一键隐私打码）"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: CloudGuard 版本与 macOS 系统版本
+      placeholder: "例如：CloudGuard v7.6.0 (Build 822) · macOS 15.4 (Apple Silicon)"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 问题描述与复现步骤
+      placeholder: "请描述哪里不对（温馨提示：在 CloudGuard 按 ⇧⌘H 可一键隐藏邮箱/IP/域名后再截图上传，切勿粘贴任何 API Key 明文！）"
+    validations:
+      required: true

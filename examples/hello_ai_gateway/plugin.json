@@ -1,0 +1,56 @@
+{
+  "id": "hello_ai_gateway",
+  "name": "示例 AI 额度网关",
+  "name_en": "示例 AI 额度网关",
+  "short_name": "示例 AI 额度网关",
+  "badge": "HE",
+  "category": "vps",
+  "source": "external",
+  "auth_mode": "credentials",
+  "accent_hex": "#0EA5E9",
+  "symbol_name": "puzzlepiece.extension.fill",
+  "console_url": "https://example.com",
+  "api_token_url": "https://example.com/api-tokens",
+  "default_base_url": "https://api.example.com/v1",
+  "auth_header_summary": "Authorization: Bearer \u003capi_token\u003e",
+  "minimal_scopes": [
+    "read:servers",
+    "read:billing"
+  ],
+  "steps": [
+    "在目标平台后台创建只读 API Token。",
+    "在 CloudGuard 密钥库（0600 + Touch ID）填入 API 地址与 Token 并保存。",
+    "点击右上角「扫描」即可自动在桌面端、CLI 与 Web/PWA 展示资产。"
+  ],
+  "capabilities": [
+    "scan"
+  ],
+  "default_visible": true,
+  "description": "示例 AI 额度网关 自定义外部插件（通过 stdin JSON 安全传入凭据，输出标准 ProviderReport）",
+  "fields": [
+    {
+      "id": "base_url",
+      "label": "API 地址 (Base URL)",
+      "label_en": "API Base URL",
+      "placeholder": "https://api.example.com/v1",
+      "kind": "text",
+      "required": false,
+      "is_secret": false,
+      "default_value": "https://api.example.com/v1"
+    },
+    {
+      "id": "api_token",
+      "label": "只读 API Token",
+      "label_en": "Read-Only API Token",
+      "placeholder": "粘贴只读 Token",
+      "kind": "secret",
+      "required": true,
+      "is_secret": true
+    }
+  ],
+  "version": "0.1.0",
+  "executable": "./run.py",
+  "installed": false,
+  "configured": false,
+  "account_count": 0
+}
