@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CloudGuard · 云哨助手</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="header">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="CloudGuard" class="brand-icon">
+        <div>
+          <div class="brand-title">CloudGuard · 云哨助手</div>
+          <div class="brand-sub">OpenAI 实时余额会话与组织提取</div>
+        </div>
+      </div>
+      <span id="statusPill" class="pill pill-idle">待捕获</span>
+    </header>
+
+    <section id="emptyView" class="card empty-card">
+      <div class="empty-title">尚未捕获到 OpenAI 登录会话</div>
+      <p class="empty-desc">
+        点击下方按钮打开或刷新 <code>platform.openai.com</code> 账单页，插件会自动从请求头提取当前账号的 <code>sess-…</code> 与全部组织 <code>org-…</code>（仅存浏览器内存，不落盘）。
+      </p>
+      <button id="openBillingBtn" class="btn btn-primary">打开 / 刷新 OpenAI 账单页自动提取</button>
+    </section>
+
+    <main id="capturedView" class="captured-wrap hidden">
+      <div id="orgStrip" class="org-strip hidden"></div>
+
+      <section class="card balance-card">
+        <div class="balance-top">
+          <span class="balance-label">OpenAI 可用授信余额 (USD)</span>
+          <span id="expiryBadge" class="pill pill-amber hidden"></span>
+        </div>
+        <div id="balanceValue" class="balance-value">查询中…</div>
+        <div id="balanceMeta" class="balance-meta">正在直查 /v1/dashboard/billing/credit_grants …</div>
+      </section>
+
+      <section class="card fields-card">
+        <div class="field-row">
+          <div class="field-info">
+            <span class="field-label">Session Key</span>
+            <code id="sessPreview" class="field-code">—</code>
+          </div>
+          <div class="field-actions">
+            <button id="toggleRevealBtn" class="btn btn-mini" title="显示或隐藏完整 Session Key">显示</button>
+            <button id="copySessBtn" class="btn btn-mini">复制 sess</button>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="field-row">
+          <div class="field-info">
+            <span class="field-label">Organization ID</span>
+            <code id="orgPreview" class="field-code">—</code>
+          </div>
+          <div class="field-actions">
+            <button id="copyOrgBtn" class="btn btn-mini">复制 org</button>
+          </div>
+        </div>
+
+        <div id="projRow" class="field-row hidden">
+          <div class="divider full-divider"></div>
+          <div class="field-info">
+            <span class="field-label">Project ID</span>
+            <code id="projPreview" class="field-code">—</code>
+          </div>
+        </div>
+      </section>
+
+      <div class="cta-group">
+        <button id="syncAppBtn" class="btn btn-primary">一键同步到 CloudGuard · 云哨并扫描</button>
+        <div class="secondary-row">
+          <button id="copyBundleBtn" class="btn btn-secondary">复制组合凭据</button>
+          <button id="refreshBtn" class="btn btn-secondary">刷新余额</button>
+          <button id="clearBtn" class="btn btn-ghost" title="清空内存中的会话缓存">清空</button>
+        </div>
+      </div>
+    </main>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <footer class="footer">
+      <span>纯本机内存隔离 · URL 零密钥传输</span>
+      <a id="openConsoleLink" href="https://platform.openai.com/settings/organization/billing/overview" target="_blank" rel="noreferrer">OpenAI 账单台 ↗</a>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

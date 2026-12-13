@@ -2,7 +2,7 @@
 
 CloudGuard 采用**双层声明式插件架构**，让 macOS 原生客户端（100% Pure AppKit）、跨平台命令行（`cloudguard`）与服务端自托管只读面板（`cloudguard serve`）共享同一套插件协议与安全沙箱：
 
-- **内置核心插件（44 家官方集成）**：涵盖公有云（GCP / AWS / 阿里云 / 腾讯云 / Azure / 华为云 / 火山引擎 / OCI / OVH / Scaleway）、海外 VPS（Hetzner / DO / Vultr / Linode / 搬瓦工 / Netcup / SolusVM）、Serverless（Cloudflare / Vercel / Railway / Render / Fly.io / Supabase / Neon / Upstash）、域名商（Spaceship / Porkbun / Namecheap / Namesilo / GoDaddy / Dynadot / Name.com / Gandi / Netim）及多 Key AI 额度监控（OpenAI / Gemini / Anthropic / xAI / Groq / Mistral / DeepSeek / OpenRouter / 硅基流动 / Kimi）。
+- **内置核心插件（48 家官方集成）**：涵盖公有云（GCP / AWS / 阿里云 / 腾讯云 / Azure / 华为云 / 火山引擎 / OCI / OVH / Scaleway）、海外 VPS（Hetzner / DO / Vultr / Linode / 搬瓦工 / Netcup / SolusVM）、Serverless（Cloudflare / Vercel / Railway / Render / Fly.io / Supabase / Neon / Upstash）、域名商（Spaceship / Porkbun / Namecheap / Namesilo / GoDaddy / Dynadot / Name.com / Gandi / Netim）及 14 家多 Key AI 额度与 Coding Plan 监控（OpenAI / Gemini / Anthropic / xAI / Groq / Mistral / DeepSeek / OpenRouter / 硅基流动 / Kimi / 智谱 BigModel / MiniMax 海螺 / 阶跃星辰 / 阿里百炼与魔搭），并配套官方开源 Chrome 扩展 `CloudGuard-Chrome-Helper` 免 F12 提取 OpenAI 实时余额会话。
 - **零编译第三方插件包（`.cgplugin` / `.zip`）**：无需改动或重新编译主程序源码，任何开发者都可以用 **Python / Node.js / Bash / Go / Rust** 编写插件并打包成 `.cgplugin` 分享给他人一键导入安装。
 
 ---

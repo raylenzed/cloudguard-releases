@@ -1,0 +1,371 @@
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --card-bg: #f5f5f7;
+  --card-border: rgba(0, 0, 0, 0.07);
+  --ink-1: #1d1d1f;
+  --ink-2: #6e6e73;
+  --ink-3: #86868b;
+  --blue: #0066cc;
+  --blue-hover: #0055b3;
+  --emerald: #188a3a;
+  --emerald-bg: rgba(40, 200, 64, 0.12);
+  --amber: #b25000;
+  --amber-bg: rgba(255, 149, 0, 0.14);
+  --btn-sec-bg: rgba(0, 0, 0, 0.055);
+  --btn-sec-hover: rgba(0, 0, 0, 0.095);
+  --divider: rgba(0, 0, 0, 0.07);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161618;
+    --card-bg: #222225;
+    --card-border: rgba(255, 255, 255, 0.09);
+    --ink-1: #f5f5f7;
+    --ink-2: #a1a1a6;
+    --ink-3: #7c7c80;
+    --blue: #0a84ff;
+    --blue-hover: #2994ff;
+    --emerald: #30d158;
+    --emerald-bg: rgba(48, 209, 88, 0.16);
+    --amber: #ff9f0a;
+    --amber-bg: rgba(255, 159, 10, 0.16);
+    --btn-sec-bg: rgba(255, 255, 255, 0.09);
+    --btn-sec-hover: rgba(255, 255, 255, 0.15);
+    --divider: rgba(255, 255, 255, 0.08);
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 364px;
+  background: var(--bg);
+  color: var(--ink-1);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+  font-size: 12.5px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+.shell {
+  padding: 14px 15px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.brand-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+}
+
+.brand-title {
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.brand-sub {
+  font-size: 11px;
+  color: var(--ink-2);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2.5px 8px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.pill-idle {
+  background: var(--btn-sec-bg);
+  color: var(--ink-2);
+}
+
+.pill-ok {
+  background: var(--emerald-bg);
+  color: var(--emerald);
+}
+
+.pill-amber {
+  background: var(--amber-bg);
+  color: var(--amber);
+}
+
+.card {
+  background: var(--card-bg);
+  border: 0.5px solid var(--card-border);
+  border-radius: 12px;
+  padding: 11px 12px;
+}
+
+.empty-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.empty-title {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.empty-desc {
+  font-size: 11.5px;
+  color: var(--ink-2);
+}
+
+.empty-desc code {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 10.8px;
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: var(--btn-sec-bg);
+}
+
+.captured-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.org-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.org-chip {
+  border: 0.5px solid var(--card-border);
+  background: var(--card-bg);
+  color: var(--ink-2);
+  border-radius: 999px;
+  padding: 3.5px 9px;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.12s ease;
+}
+
+.org-chip.active {
+  background: var(--ink-1);
+  color: var(--bg);
+  border-color: transparent;
+  font-weight: 600;
+}
+
+.balance-card {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.balance-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.balance-label {
+  font-size: 11px;
+  color: var(--ink-2);
+}
+
+.balance-value {
+  font-size: 23px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  color: var(--ink-1);
+}
+
+.balance-meta {
+  font-size: 11px;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.fields-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.field-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+.field-label {
+  font-size: 10.5px;
+  color: var(--ink-3);
+  font-weight: 500;
+}
+
+.field-code {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 11.2px;
+  color: var(--ink-1);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.field-actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.divider {
+  height: 0.5px;
+  background: var(--divider);
+  width: 100%;
+}
+
+.full-divider {
+  flex-basis: 100%;
+  margin-bottom: 4px;
+}
+
+.cta-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.secondary-row {
+  display: flex;
+  gap: 6px;
+}
+
+.btn {
+  border: none;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 8px 12px;
+  transition: background 0.12s ease, opacity 0.12s ease;
+}
+
+.btn:active {
+  opacity: 0.82;
+}
+
+.btn-primary {
+  background: var(--blue);
+  color: #ffffff;
+  width: 100%;
+}
+
+.btn-primary:hover {
+  background: var(--blue-hover);
+}
+
+.btn-secondary {
+  flex: 1;
+  background: var(--btn-sec-bg);
+  color: var(--ink-1);
+  font-weight: 500;
+  padding: 6.5px 9px;
+  font-size: 11.5px;
+}
+
+.btn-secondary:hover {
+  background: var(--btn-sec-hover);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--ink-2);
+  font-weight: 500;
+  padding: 6.5px 8px;
+  font-size: 11.5px;
+}
+
+.btn-ghost:hover {
+  background: var(--btn-sec-bg);
+}
+
+.btn-mini {
+  background: var(--btn-sec-bg);
+  color: var(--ink-1);
+  border-radius: 6px;
+  padding: 3.5px 7.5px;
+  font-size: 10.8px;
+  font-weight: 500;
+}
+
+.btn-mini:hover {
+  background: var(--btn-sec-hover);
+}
+
+.toast {
+  background: var(--ink-1);
+  color: var(--bg);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 11.2px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 10.5px;
+  color: var(--ink-3);
+  padding-top: 2px;
+}
+
+.footer a {
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
