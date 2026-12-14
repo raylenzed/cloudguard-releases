@@ -13,12 +13,18 @@
         <img src="icons/icon48.png" alt="CloudGuard" class="brand-icon">
         <div>
           <div class="brand-title">CloudGuard · 云哨助手</div>
-          <div class="brand-sub">OpenAI 实时余额会话与组织提取</div>
+          <div class="brand-sub">OpenAI & X API 实时额度一键提取</div>
         </div>
       </div>
       <span id="statusPill" class="pill pill-idle">待捕获</span>
     </header>
 
+    <nav class="provider-tabs" role="tablist">
+      <button id="tabOpenAI" class="tab-btn active" role="tab">OpenAI API</button>
+      <button id="tabXAPI" class="tab-btn" role="tab">X API (console.x.com)</button>
+    </nav>
+
+    <div id="openaiPanel" class="panel-wrap">
     <section id="emptyView" class="card empty-card">
       <div class="empty-title">尚未捕获到 OpenAI 登录会话</div>
       <p class="empty-desc">
@@ -28,6 +34,16 @@
     </section>
 
     <main id="capturedView" class="captured-wrap hidden">
+      <section id="accountCard" class="card account-card">
+        <div id="accountAvatar" class="account-avatar">O</div>
+        <div class="account-info">
+          <div id="accountName" class="account-name">正在识别 OpenAI 账号…</div>
+          <div id="accountEmail" class="account-email">从登录会话自动识别当前邮箱</div>
+        </div>
+        <button id="reloadIdentityBtn" class="btn btn-mini hidden" title="刷新 platform.openai.com 捕获当前账号邮箱">刷新识别</button>
+        <button id="copyEmailBtn" class="btn btn-mini hidden" title="复制当前登录的 OpenAI 账号邮箱">复制邮箱</button>
+      </section>
+
       <div id="orgStrip" class="org-strip hidden"></div>
 
       <section class="card balance-card">
@@ -81,6 +97,56 @@
         </div>
       </div>
     </main>
+    </div>
+
+    <div id="xapiPanel" class="panel-wrap hidden">
+      <section id="xEmptyView" class="card empty-card">
+        <div class="empty-title">尚未捕获到 X Developer Console 会话</div>
+        <p class="empty-desc">
+          点击下方按钮打开或刷新 <code>console.x.com</code>，插件会自动捕获 Account ID 并读取当前浏览器会话实时预览免费赠金与充值余额（纯内存运行，绝不落盘）。
+        </p>
+        <button id="openXConsoleBtn" class="btn btn-primary">打开 / 刷新 X 开发者控制台自动提取</button>
+      </section>
+
+      <main id="xCapturedView" class="captured-wrap hidden">
+        <section class="card balance-card">
+          <div class="balance-top">
+            <span class="balance-label">X API 可用总额度 (USD)</span>
+            <span id="xExpiryBadge" class="pill pill-amber hidden"></span>
+          </div>
+          <div id="xBalanceValue" class="balance-value">查询中…</div>
+          <div id="xBalanceMeta" class="balance-meta">正在直查 console.x.com /credits …</div>
+        </section>
+
+        <section class="card fields-card">
+          <div class="field-row">
+            <div class="field-info">
+              <span class="field-label">Console Account ID</span>
+              <code id="xAccountPreview" class="field-code">—</code>
+            </div>
+            <div class="field-actions">
+              <button id="copyXAccBtn" class="btn btn-mini">复制 ID</button>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="field-row">
+            <div class="field-info">
+              <span class="field-label">会话凭据状态（auth_token + ct0 / x-csrf-token）</span>
+              <code id="xCookieStatus" class="field-code">检测中…</code>
+            </div>
+          </div>
+        </section>
+
+        <div class="cta-group">
+          <button id="syncXAppBtn" class="btn btn-primary">一键同步 X 额度到 CloudGuard · 云哨</button>
+          <div class="secondary-row">
+            <button id="copyXBundleBtn" class="btn btn-secondary">复制 cURL 凭据</button>
+            <button id="refreshXBtn" class="btn btn-secondary">刷新余额</button>
+            <button id="clearXBtn" class="btn btn-ghost" title="清空内存中的 X 会话缓存">清空</button>
+          </div>
+        </div>
+      </main>
+    </div>
 
     <div id="toast" class="toast hidden"></div>
 

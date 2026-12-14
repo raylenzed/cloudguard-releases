@@ -1,18 +1,20 @@
 {
   "manifest_version": 3,
-  "name": "CloudGuard · 云哨助手 (OpenAI 余额会话提取)",
+  "name": "CloudGuard · 云哨助手 (OpenAI & X API 余额提取)",
   "short_name": "云哨助手",
-  "version": "1.0.0",
-  "description": "自动捕获 platform.openai.com 的 Session Key (sess-…) 与全部 Organization ID (org-…)，实时预览 credit_grants 余额并一键同步至 CloudGuard · 云哨。",
+  "version": "1.2.0",
+  "description": "自动识别 OpenAI 账号邮箱/余额会话 (sess-…) 与 X Developer Console (console.x.com) 实时额度，一键安全同步至 CloudGuard · 云哨。",
   "permissions": [
     "webRequest",
     "storage",
     "tabs",
+    "cookies",
     "clipboardWrite"
   ],
   "host_permissions": [
     "https://api.openai.com/*",
-    "https://platform.openai.com/*"
+    "https://platform.openai.com/*",
+    "https://console.x.com/*"
   ],
   "background": {
     "service_worker": "background.js"
